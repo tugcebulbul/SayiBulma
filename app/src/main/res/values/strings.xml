@@ -1,3 +1,39 @@
 <resources>
-    <string name="app_name">Sayı Bulmaca</string>
+    <!-- Genel Uygulama -->
+    <string name="app_name">Sayı Tahmini</string>
+
+    <!-- Menü Ekranı (MenuActivity) -->
+    <string name="menu_gold">%1$d Altın</string>
+    <string name="menu_xp_info">%1$d / %2$d XP</string>
+    <string name="menu_mode_digits">%1$d Basamaklı</string>
+    <string name="menu_mode_locked">🔒 Lvl %1$d</string>
+    <string name="menu_toast_locked">Bu modu açmak için Seviye %1$d olmalısın!</string>
+    <string name="menu_how_to_play">Nasıl Oynanır?</string>
+
+    <!-- Oyun Ekranı (MainActivity) -->
+    <string name="game_level_info">%1$d Basamaklı</string>
+    <string name="game_score">Puan: %1$d</string>
+    <string name="game_gold">%1$d G</string>
+    <string name="game_button_guess">Dene</string>
+
+    <!-- Oyun Ekranı Uyarıları (Toast) -->
+    <string name="game_toast_fill_all">Lütfen tüm kutuları doldurun</string>
+    <string name="game_toast_no_repeat">Rakamlar tekrar etmemeli!</string>
+    <string name="game_toast_no_gold">Yetersiz Altın!</string>
+    <string name="game_toast_hint_reveal">%1$d. Rakam: %2$s</string>
+    <string name="game_toast_hint_eliminate">Sayıda yok: %1$s</string>
+
+    <!-- Pes Etme Penceresi (Give Up Dialog) -->
+    <string name="dialog_give_up_title">Pes mi ediyorsun?</string>
+    <string name="dialog_give_up_message">Sayıyı bulamadın mı? Gizli sayıyı görmek ve pes etmek istiyor musun? Puan kazanamayacaksın.</string>
+    <string name="dialog_give_up_yes">Evet, Pes Et</string>
+    <string name="dialog_give_up_cancel">İptal</string>
+
+    <!-- Oyun Bitti Penceresi (Game Over Dialog) -->
+    <string name="dialog_game_over_title">OYUN BİTTİ</string>
+    <string name="dialog_game_over_score">Puan: %1$d</string>
+    <string name="dialog_game_over_time">Süre: %1$dsn</string>
+    <string name="dialog_game_over_xp_gained">+%1$d XP</string>
+    <string name="dialog_game_over_xp_level_up">+%1$d XP\nSEVİYE ATLADIN!</string>
+    <string name="dialog_game_over_home_button">Ana Menü</string>
 </resources>
